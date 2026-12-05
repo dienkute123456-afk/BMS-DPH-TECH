@@ -91,10 +91,6 @@ fun SettingsScreen(vm: AppViewModel, onExport: () -> Unit, onImport: () -> Unit,
             if (s.profile.limited) {
                 Spacer(Modifier.height(12.dp))
                 Note((if (vi) "Mạch: " else "Board: ") + (if (vi) s.profile.nameVi else s.profile.nameEn) + " · " + s.hwName, C.okBg, Color(0xFF1E6B3C))
-            } else if (s.hwName.isNotEmpty()) {
-                Spacer(Modifier.height(12.dp))
-                Note((if (vi) "Mạch JBD \"${s.hwName}\" không có trong danh sách hồ sơ: app không giới hạn giá trị, hãy kiểm tra kỹ trước khi ghi."
-                      else "JBD board \"${s.hwName}\" has no profile: no safety limits, check values before writing."))
             }
             if (group.locked && !s.unlocked) {
                 Spacer(Modifier.height(12.dp))

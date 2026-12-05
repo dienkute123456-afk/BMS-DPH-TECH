@@ -1,4 +1,4 @@
-# App BMS (Android) – hướng dẫn build và thử trên mạch JBD
+# App DPH BMS (Android) – hướng dẫn build và thử trên mạch JBD
 
 ## Build ra file APK bằng GitHub (không cần cài gì trên máy)
 1. Tạo tài khoản miễn phí tại github.com, bấm **New repository**, đặt tên ví dụ `bms-app`, chọn **Private**.
@@ -24,8 +24,7 @@ Nếu build báo lỗi (dấu X đỏ), mở lần chạy đó, chép phần ch�
 ## Cấu trúc mã nguồn
 - `protocol/Jbd.kt` – khung lệnh, checksum, ghép gói BLE, đọc thông tin cơ bản và điện áp cell.
 - `protocol/Params.kt` – bảng thanh ghi cài đặt (theo JBDTools và dự án mã nguồn mở jbdtool).
-- `protocol/Profiles.kt` – hồ sơ mạch: Mạch A 3–4S, Mạch B 6–24S, mạch JBD bất kỳ.
-  Tên phần cứng `BMSVN-A` / `BMSVN-B` là tạm, đổi khi đặt tên mạch thật.
+- `protocol/Profiles.kt` – giống app JBD: mọi mạch dùng chung, số cell và giới hạn đọc từ chính BMS.
 - `ble/BleClient.kt` – kết nối Bluetooth (dịch vụ FF00, FF01 nhận, FF02 gửi).
 - `AppViewModel.kt` – logic app; `ui/` – các màn hình.
 - `app/src/test/...` – kiểm tra tự động phần giao thức, chạy mỗi lần build.

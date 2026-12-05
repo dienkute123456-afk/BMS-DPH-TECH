@@ -90,10 +90,10 @@ class JbdTest {
         assertEquals(null, Params.byKey.getValue("covp_delay").validate("2", true))
     }
 
-    @Test fun profilesMatch() {
+    @Test fun everyBoardWorksLikeJbdApp() {
         assertEquals("JBD", Profiles.match("JBD-SP04S034").id)
-        assertEquals("B", Profiles.match("BMSVN-B-20S-100A").id)
-        assertEquals(100, Profiles.boardB.gradeFor("BMSVN-B-20S-100A")?.amps)
+        assertEquals("JBD", Profiles.match("DPH-B-20S-100A").id)
+        assertEquals(false, Profiles.match("anything").limited)
     }
 
     @Test fun stringRegisters() {

@@ -46,7 +46,7 @@ fun ConnectScreen(vm: AppViewModel) {
     Column(Modifier.fillMaxSize().background(C.ground)) {
         Column(Modifier.fillMaxWidth().background(C.green).padding(start = 20.dp, end = 20.dp, top = 28.dp, bottom = 22.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("BMS", color = C.headMuted, fontSize = 13.sp, modifier = Modifier.weight(1f))
+                Text("DPH BMS", color = C.headMuted, fontSize = 13.sp, modifier = Modifier.weight(1f))
                 LangToggle(vi) { vm.setVi(it) }
             }
             Text(if (vi) "Kết nối pin" else "Connect battery", color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.Bold)

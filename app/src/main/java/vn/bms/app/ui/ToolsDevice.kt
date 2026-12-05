@@ -204,7 +204,6 @@ fun DeviceScreen(vm: AppViewModel) {
                 val info = s.info
                 listOf(
                     (if (vi) "Phần cứng" else "Hardware") to s.hwName.ifEmpty { "--" },
-                    (if (vi) "Hồ sơ mạch" else "Board profile") to (if (vi) s.profile.nameVi else s.profile.nameEn),
                     (if (vi) "Phiên bản firmware" else "Firmware") to (info?.swVersion ?: "--"),
                     (if (vi) "Ngày sản xuất" else "Production date") to (info?.mfgDate ?: "--"),
                     (if (vi) "Số cell" else "Cells") to (info?.cellCount?.toString() ?: "--"),
